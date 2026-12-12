@@ -28,11 +28,13 @@ https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-Escolha-seu-Sobrevivent
 ```
 3. Abra seu mundo **Sangue Escuro** e vá em Configurações → Gerenciar módulos.
 4. Ative **Sangue Escuro: Escolha seu Sobrevivente!** e salve.
-Após o recarregamento, o módulo estará ativo. Confira os requisitos de compatibilidade e as instruções de uso na página de cada módulo.
+Após o recarregamento, abra **Configurações → Sangue Escuro: Escolha seu Sobrevivente → Configurar elenco**. Prepare os personagens e use **Abrir para jogadores conectados** para apresentar a galeria.
 
-**Requisitos:** Foundry VTT 13+
+Para deixar um jogador sem personagem, use **Desvincular** no cartão dele, confira a ficha e escolha se também deseja retirar as permissões de controle antes de confirmar. O botão também atende atribuições externas ao elenco; cancelar preserva os vínculos e as permissões.
+
+**Requisitos:** Foundry VTT 13. Funciona de forma independente, sem exigir o sistema ou outros módulos.
 >
-**Créditos:** Adaptação independente inspirada em Claim Your Hero, do [Mestre Digital](https://www.youtube.com/c/MestreDigital)
+**Créditos:** Adaptação independente inspirada em Claim Your Hero, do [Mestre Digital](https://www.youtube.com/c/MestreDigital). Créditos completos em [CREDITOS.md](CREDITOS.md). A distribuição do módulo segue a [GPLv3](LICENSE.md), com a atribuição MIT das rotinas auxiliares preservada em [LICENCAS-TERCEIROS.md](LICENCAS-TERCEIROS.md).
 >
 ### Observação
 **O uso dessas extensões é opcional.** Você pode jogar com o sistema base e adicionar os módulos conforme as necessidades da sua mesa.

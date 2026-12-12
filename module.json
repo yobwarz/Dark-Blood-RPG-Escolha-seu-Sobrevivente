@@ -2,7 +2,7 @@
   "id": "escolha-seu-sobrevivente",
   "title": "Sangue Escuro: Escolha seu Sobrevivente",
   "description": "Galeria independente de seleção de personagens, elenco do Mestre, funções de equipe e atribuição de permissões com confirmação.",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "authors": [
     {
       "name": "Yob Warz",
@@ -26,11 +26,10 @@
   "styles": [
     "assets/selecao.css"
   ],
-  "license": "https://github.com/yobwarz/Dark-Blood-RPG-Escolha-seu-Sobrevivente/blob/main/LICENSE",
+  "license": "LICENSE.md",
   "readme": "https://github.com/yobwarz/Dark-Blood-RPG-Escolha-seu-Sobrevivente/blob/main/README.md",
   "bugs": "https://github.com/yobwarz/Dark-Blood-RPG-Escolha-seu-Sobrevivente/issues",
-  "changelog": "https://github.com/yobwarz/Dark-Blood-RPG-Escolha-seu-Sobrevivente/releases",
   "url": "https://github.com/yobwarz/Dark-Blood-RPG-Escolha-seu-Sobrevivente",
   "manifest": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-Escolha-seu-Sobrevivente/main/module.json",
-  "download": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-Escolha-seu-Sobrevivente/v0.1.6/dist/escolha-seu-sobrevivente.zip"
+  "download": "https://sangue-escuro-rpg.dualpause1.chatgpt.site/escolha-seu-sobrevivente-0.1.7.zip"
 }
